@@ -60,6 +60,4 @@ makersuite.google.com
 generativeai.google
 proactivebackend-pa.googleapis.com
 apis.google.com
-in.appcenter.ms
-challenges.cloudflare.com
 perplexity.ai
