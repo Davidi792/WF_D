@@ -82366,7 +82366,6 @@ holly.cinemaos.in
 api.themoviedb.org
 cdn.jwplayer.com
 cinemaos.tech
-challenges.cloudflare.com
 edge2.framextv.app
 edge2.framextv.app
 eruzei.com
